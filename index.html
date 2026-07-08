@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NebulaBeats - AI Music Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>🎵 NebulaBeats</h2>
+        </div>
+
+        <ul class="menu">
+            <li><i class="fa-solid fa-house"></i> Home</li>
+            <li><i class="fa-solid fa-compass"></i> Discover</li>
+            <li><i class="fa-solid fa-book"></i> Library</li>
+            <li><i class="fa-solid fa-heart"></i> Favorites</li>
+            <li><i class="fa-solid fa-chart-line"></i> Trending</li>
+            <li><i class="fa-solid fa-gear"></i> Settings</li>
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <!-- Top Bar -->
+
+        <div class="top-bar">
+
+            <div class="search-box">
+                <input type="text"
+                placeholder="Search songs, artists, playlists...">
+            </div>
+
+            <div class="right-tools">
+
+                <div id="clock">
+                    00:00:00
+                </div>
+
+                <button id="theme-toggle">
+                    🌙
+                </button>
+
+                <div class="profile">
+                    <i class="fa-solid fa-user"></i>
+                    Music Explorer
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Hero -->
+
+        <section class="hero">
+
+            <h1 id="hero-title"></h1>
+
+            <p>
+                Discover futuristic music experiences,
+                trending playlists and your favorite artists.
+            </p>
+
+            <button class="explore-btn">
+                Explore Music
+            </button>
+
+        </section>
+
+        <!-- Featured Banner -->
+
+        <section class="featured">
+
+            <h2>🔥 Featured Playlist</h2>
+
+            <h1>Top Global Hits 2026</h1>
+
+            <p>
+                Listen to the hottest songs around the world.
+            </p>
+
+        </section>
+
+        <!-- Categories -->
+
+        <h2 class="section-title">
+            Browse Categories
+        </h2>
+
+        <div class="categories">
+
+            <button>Trending</button>
+            <button>Pop</button>
+            <button>Rock</button>
+            <button>EDM</button>
+            <button>Lo-Fi</button>
+            <button>Hip Hop</button>
+
+        </div>
+
+        <!-- Recently Played -->
+
+        <h2 class="section-title">
+            Recently Played
+        </h2>
+
+        <div class="recently-played">
+
+            <div class="recent-card">🎵 Shape Of You</div>
+            <div class="recent-card">🎧 Blinding Lights</div>
+            <div class="recent-card">🎤 Perfect</div>
+            <div class="recent-card">🎶 Believer</div>
+
+        </div>
+
+        <!-- Mood Section -->
+
+        <h2 class="section-title">
+            Music By Mood
+        </h2>
+
+        <div class="moods">
+
+            <div class="mood">😊 Happy</div>
+            <div class="mood">😌 Relaxed</div>
+            <div class="mood">💪 Motivated</div>
+            <div class="mood">❤️ Romantic</div>
+            <div class="mood">🎉 Party</div>
+            <div class="mood">🔥 Energetic</div>
+
+        </div>
+
+        <!-- Artist Spotlight -->
+
+        <h2 class="section-title">
+            Artist Spotlight
+        </h2>
+
+        <div class="artist">
+
+            <h3>🎤 Ed Sheeran</h3>
+
+            <p>Monthly Listeners: 25M+</p>
+
+            <p>Top Song: Perfect</p>
+
+        </div>
+
+        <!-- Trending Playlists -->
+
+        <h2 class="section-title">
+            Trending Playlists
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="images/top-hits.jpg" alt="">
+                <h3>Top Hits</h3>
+                <p>Best songs of the week.</p>
+                <button class="play-btn">▶ Play</button>
+            </div>
+
+            <div class="card">
+                <img src="images/chill.jpg" alt="">
+                <h3>Chill Vibes</h3>
+                <p>Relax and unwind.</p>
+                <button class="play-btn">▶ Play</button>
+            </div>
+
+            <div class="card">
+                <img src="images/workout-mix.jpg.jpg" alt="">
+                <h3>Workout Mix</h3>
+                <p>Boost your energy.</p>
+                <button class="play-btn">▶ Play</button>
+            </div>
+
+            <div class="card">
+                <img src="images/focus-mode.jpg.jpg" alt="">
+                <h3>Focus Mode</h3>
+                <p>Stay productive.</p>
+                <button class="play-btn">▶ Play</button>
+            </div>
+
+            <div class="card">
+                <img src="images/party-time.jpg.jpg" alt="">
+                <h3>Party Time</h3>
+                <p>Weekend celebration.</p>
+                <button class="play-btn">▶ Play</button>
+            </div>
+
+            <div class="card">
+                <img src="images/love-songs.jpg.jpg" alt="">
+                <h3>Love Songs</h3>
+                <p>Romantic collection.</p>
+                <button class="play-btn">▶ Play</button>
+            </div>
+
+        </div>
+
+        <!-- Statistics -->
+
+        <h2 class="section-title">
+            Platform Statistics
+        </h2>
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <div class="counter" data-target="150">0</div>
+                <p>Playlists</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="counter" data-target="5000">0</div>
+                <p>Songs</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="counter" data-target="100">0</div>
+                <p>K Streams</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="counter" data-target="50">0</div>
+                <p>Artists</p>
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+
+        <footer>
+
+            <p>
+                © 2026 NebulaBeats | AI Music Dashboard
+            </p>
+
+        </footer>
+
+    </main>
+
+    <!-- Floating Music Note -->
+
+    <div class="music-note">
+        🎵
+    </div>
+
+    <!-- Spotify Style Player -->
+
+    <div class="player-bar">
+
+        <div class="song-details">
+            🎵 Select a Playlist
+        </div>
+
+        <div class="player-controls">
+            <button>⏮</button>
+            <button id="playBtn">▶</button>
+            <button>⏭</button>
+        </div>
+
+        <div class="volume">
+            🔊
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
